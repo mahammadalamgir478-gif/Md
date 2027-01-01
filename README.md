@@ -1,3 +1,4 @@
 # Md
-This is my first git Repository.
-Author-Md Alamgir
+This is my first git Repository
+<bt>
+Author - Md Alamgir
